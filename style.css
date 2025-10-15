@@ -1,0 +1,88 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    background-color: #efefef;
+    text-align: center;
+    justify-content: center;
+    display: flex;
+}
+
+ header {
+    margin-top: 50px;
+    border: 10px solid gray;
+    height: 400px;
+    width: 150px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 5px black;
+ }
+
+ main {
+    background: black;
+    height: 380px;
+ }
+
+ main #red {
+    border-radius: 50%;
+    height: 70px;
+    width: 70px;
+    position: absolute;
+    margin-left: 25px;
+    margin-top: 40px;
+    background: red;
+    animation:  light 7s linear infinite;
+
+ }
+
+
+ main #yellow {
+    border-radius: 50%;
+    height: 70px;
+    width: 70px;
+    position: absolute;
+    margin-left: 25px;
+    background: yellow;
+    margin-top: 150px;
+    animation:  sec_light 7s linear infinite;
+ }
+
+ main #green {
+    border-radius: 50%;
+    height: 70px;
+    width: 70px;
+    position: absolute;
+    margin-left: 25px;
+    background-color: green;
+    margin-top: 270px;
+    animation:  third_light 7s linear infinite;
+ }
+
+ footer {
+    background: black;
+    height: 300px;
+    width: 30px;
+    margin-top: 430px;
+    margin-left: -90px;
+    border-bottom-right-radius: 5px;
+    border-bottom-left-radius: 5px;
+ }
+
+@keyframes  light {
+   from {background-color: red;}
+   to {background-color: yellow;}
+ }
+
+ @keyframes  sec_light {
+   from {background-color: yellow;}
+   to {background-color: green;}
+ }
+
+
+ @keyframes  third_light {
+   from {background-color: green;}
+   to {background-color: red;}
+ }
